@@ -1,4 +1,4 @@
-# Welcome to the ljmulib/infopoint wiki!
+### # Welcome to the ljmulib/infopoint wiki!
 
 You can view the code deployed at https://ljmulib.github.io/infopoint/
 
