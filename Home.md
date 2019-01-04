@@ -2,13 +2,16 @@
 
 You can view the code deployed at https://ljmulib.github.io/infopoint/
 
+There shouldn't be any surprises here (except some kludgey code in places)
+
+The design uses the framewoek at https://materializecss.com/ 
+
+
 ## Emoji
 
-The following emoji could be used instead of images for button icons if available in the deployment OS.
+At one point we were looking at using emoji instead of images for button icons. Advantages of emoji: no separate image files to maintain; free-to-use; high quality scalable graphics; colours, shading, size, etc, all easily manageable in CSS; independent of corporate web design.
 
-Advantages of emoji: no separate image files to maintain; free-to-use; high quality scalable graphics; colours, shading, size, etc, all easily manageable in CSS.
-
-More emoji at https://emojipedia.org/
+The following emoji were suggested.
 
 🔍
 📚
@@ -25,7 +28,10 @@ More emoji at https://emojipedia.org/
 ❓
 🔑
 ⌨️
-If Emoji are unsupported natively we could try including Twitters Open Licence Emoji using https://github.com/ellekasai/twemoji-awesome
+
+More emoji at https://emojipedia.org/. Twitters Open Licence Emoji available via https://github.com/ellekasai/twemoji-awesome
+
+Anyway we're not doing that this time.
 
 ## Links
 Target links for buttons (check 'em!):
