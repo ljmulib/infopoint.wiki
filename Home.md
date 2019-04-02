@@ -47,3 +47,7 @@ Find A PC: https://freepc.ljmu.ac.uk
 FAQs: https://ljmu.libanswers.com
 
 Reading Lists: https://ljmu.keylinks.org/#/
+
+## Something Else
+
+[[PC Availability Icon Ideas]]
